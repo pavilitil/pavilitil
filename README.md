@@ -1,10 +1,5 @@
-- 👋 Hi, I’m @pavilitil
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+Роблю невеликі інструменти під свої задачі та експериментую із залізом.
 
-<!---
-pavilitil/pavilitil is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Зараз основний проєкт — [target-tracking-cart](https://github.com/pavilitil/target-tracking-cart): автономна 4WD-платформа на Raspberry Pi 4, ESP32 і YOLOv8n із веб-інтерфейсом для керування.
+
+Основний стек: Python, TypeScript, C++ (ESP32 / Arduino), Chrome Extensions.
